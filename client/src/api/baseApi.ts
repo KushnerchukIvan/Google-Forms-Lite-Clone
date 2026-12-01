@@ -59,7 +59,8 @@ const isGraphQLClientErrorLike = (
 };
 
 export const client = new GraphQLClient(
-  import.meta.env.VITE_GRAPHQL_URL ?? 'http://localhost:4000/graphql',
+  import.meta.env.VITE_GRAPHQL_URL ??
+    (import.meta.env.PROD ? '/api/graphql' : 'http://localhost:4000/graphql'),
 );
 
 const requestBaseQuery = graphqlRequestBaseQuery<GraphQLApiError>({
