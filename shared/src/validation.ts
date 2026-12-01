@@ -256,6 +256,21 @@ export const validateAnswerInput = (
           );
         }
         break;
+      case 'PARAGRAPH':
+        if (answer.value.length > 1) {
+          problems.push(
+            questionProblem(question.id, 'Text questions accept one value.'),
+          );
+        }
+        if (answer.value.some((value) => value.length > FORM_LIMITS.paragraph)) {
+          problems.push(
+            questionProblem(
+              question.id,
+              `Text answers can be at most ${String(FORM_LIMITS.answerText)} characters.`,
+            ),
+          );
+        }
+        break;
       default:
         assertNever(question.type);
     }

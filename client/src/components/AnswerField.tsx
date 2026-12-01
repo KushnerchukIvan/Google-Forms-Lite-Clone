@@ -125,6 +125,29 @@ export function AnswerField({
           </div>
         </fieldset>
       );
+      case 'PARAGRAPH':
+        {
+          return(
+            <>
+              <label className="question-label" htmlFor={`answer-${question.id}`}>
+                {question.title}
+                {question.required && <span className="required"> *</span>}
+              </label>
+              <textarea
+                id={`answer-${question.id}`}
+                className="field"
+                value={value[0] ?? ''}
+                placeholder="Your answer"
+                maxLength={FORM_LIMITS.paragraph}
+                aria-invalid={invalid}
+                aria-describedby={errorId}
+                onChange={(event) => {
+                  onChange([event.target.value]);
+                }}
+              />
+            </>
+          )
+        }
     default:
       return assertNever(question.type);
   }
