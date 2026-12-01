@@ -96,7 +96,8 @@ export type QuestionInput = {
   type: QuestionType;
 };
 
-export type QuestionType = 'CHECKBOX' | 'DATE' | 'MULTIPLE_CHOICE' | 'TEXT';
+export type QuestionType =
+  'CHECKBOX' | 'DATE' | 'MULTIPLE_CHOICE' | 'PARAGRAPH' | 'TEXT';
 
 export type Response = {
   __typename?: 'Response';

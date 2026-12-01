@@ -8,6 +8,7 @@ const questionTypes = [
   { type: 'MULTIPLE_CHOICE', label: 'Multiple choice' },
   { type: 'CHECKBOX', label: 'Checkboxes' },
   { type: 'DATE', label: 'Date' },
+  { type: 'PARAGRAPH', label: 'Paragraph'}
 ] as const;
 
 export function BuilderPage() {

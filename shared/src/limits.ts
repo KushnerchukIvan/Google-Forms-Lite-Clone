@@ -6,4 +6,5 @@ export const FORM_LIMITS = {
   optionLabel: 100,
   questions: 50,
   optionsPerQuestion: 20,
+  paragraph: 5000,
 } as const;
