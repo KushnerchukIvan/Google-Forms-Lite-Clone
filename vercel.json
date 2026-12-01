@@ -2,7 +2,7 @@
   "buildCommand": "npm run build",
   "outputDirectory": "client/dist",
   "functions": {
-    "api/graphql.ts": {
+    "api/graphql.mjs": {
       "includeFiles": "shared/schema.graphql"
     }
   },
